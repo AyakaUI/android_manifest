@@ -14,7 +14,7 @@ repo init -u https://github.com/AyakaUI/android_manifest.git -b seventeen --git-
 Then, sync the repository:
 
 ```bash
-repo sync
+repo sync -j16
 ```
 
 ## Building the System
