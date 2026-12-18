@@ -27,20 +27,15 @@
   <remove-project name="platform/frameworks/base" />
   <remove-project name="platform/frameworks/native" />
   <remove-project name="platform/frameworks/opt/telephony" />
-  <remove-project name="platform/hardware/google/pixel" />
-  <remove-project name="platform/hardware/google/pixel-sepolicy" />
   <remove-project name="platform/hardware/interfaces" />
   <remove-project name="platform/hardware/libhardware" />
   <remove-project name="platform/hardware/nxp/nfc" />
   <remove-project name="platform/hardware/nxp/secure_element" />
   <remove-project name="platform/hardware/st/nfc" />
   <remove-project name="platform/hardware/qcom/wlan" />
-  <remove-project name="platform/kernel/configs" />
-  <remove-project name="platform/packages/apps/ParanoidSense" />
+
   <remove-project name="platform/packages/apps/Settings" />
-  <remove-project name="platform/packages/apps/TouchGestures" />
   <remove-project name="platform/packages/apps/TV" />
-  <remove-project name="platform/packages/apps/Updater" />
   <remove-project name="platform/packages/modules/adb" />
   <remove-project name="platform/packages/modules/Bluetooth" />
   <remove-project name="platform/packages/modules/Connectivity" />
